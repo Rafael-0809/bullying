@@ -1,3 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* fonte */
+html {
+    font-size: 100%;
+}
+
 body {
-    background-color: aliceblue;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* usei ia*/
+@media screen and (min-width: 1024px) {
+    html {
+        font-size: 112.5%;
+    }
+}
+
+.geral {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.topico {
+    padding: 40px 0;
+    border-bottom: 1px solid #ddd;
+    color: #2a2b2c;
+}
+
+.topico:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-left: 4px solid #0b0542;
+    padding-left: 15px;
+}
+
+.content-block {
+    overflow: auto;
+    padding-bottom: 20px;
+}
+
+.float-image {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.float-image.left {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.content-block p {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+@media screen and (max-width: 768px) {
+    .float-image {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+     .h2 {
+        font-size: 1.5rem;
+    }
 }
